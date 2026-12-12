@@ -1,0 +1,13 @@
+<!-- Put this file in the SAME folder as main.xml (so models/ resolves). -->
+<mujoco model="pick_place_scene">
+    <include file="main.xml" />
+
+    <worldbody>
+        <!-- Start pose here is overridden by pick_place.cpp; only the size matters. -->
+        <body name="cube" pos="0.20 0.10 0.02">
+            <freejoint name="cube_joint" />
+            <geom name="cube_geom" type="box" size="0.02 0.02 0.02" mass="0.05"
+                  rgba="0.9 0.2 0.2 1" />
+        </body>
+    </worldbody>
+</mujoco>
